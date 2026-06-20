@@ -18,7 +18,7 @@ describe('Education Component', () => {
 
         expect(screen.getByText(/B.Sc. Engineering in CSE/i)).toBeInTheDocument();
         expect(screen.getByText(/Rangamati Science and Technology University/i)).toBeInTheDocument();
-        expect(screen.getByText(/3.73/i)).toBeInTheDocument();
+        expect(screen.getByText(/3.74/i)).toBeInTheDocument();
         expect(screen.getByText(/March 2020 – February 2026/i)).toBeInTheDocument();
     });
 });

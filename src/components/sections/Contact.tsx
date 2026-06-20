@@ -10,7 +10,7 @@ export function Contact() {
                         Ready to initiate a build?
                     </h3>
                     <p className="text-xl text-secondary font-body leading-relaxed mb-12 max-w-lg">
-                        My inbox is open for engineering roles, technical consultations, and strategic product builds. I typically respond within 24 hours. No recruiter spam, just direct developer-to-developer conversation.
+                        My inbox is open for engineering roles, technical consultations, and strategic product builds. I typically respond within 24 hours. Whether you have an opportunity in mind or just want to say hi, feel free to reach out through any of the channels below.
                     </p>
 
                     <div className="space-y-6">

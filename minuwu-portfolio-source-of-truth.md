@@ -30,7 +30,7 @@ Mohammad Minhazul Abedin is a Software Engineer and CS graduate from Bangladesh 
 ### Personality Trait Callouts (visual cards in About section)
 - RESILIENT -- Ships despite constraints. Built TSync while a student, solving a real campus problem.
 - CREATIVE -- Turns functional software into thoughtful experiences with thematic UI and strong UX instincts.
-- DETAIL-ORIENTED -- CGPA 3.73/4.00. Processed a 592k-character book into a clean dataset. Sweats the details.
+- DETAIL-ORIENTED -- CGPA 3.74/4.00. Processed a 592k-character book into a clean dataset. Sweats the details.
 - SECURITY-AWARE -- Holds IBM Cybersecurity Analyst Professional Certificate and Google IT Support cert. Privacy-by-design in all products.
 
 ### One-line identity (for meta tags, SEO, social previews)
@@ -76,10 +76,10 @@ DESIGN INSTRUCTION: The email minhazulab3din@gmail.com MUST appear in: the hero 
 | Institution | Rangamati Science and Technology University (RMSTU) |
 | Location | Rangamati, Bangladesh |
 | Duration | March 2020 -- January 2026 (expected) |
-| CGPA | 3.73 / 4.00 |
+| CGPA | 3.74 / 4.00 |
 | Status | Final year / Expected graduation Jan 2026 |
 
-Display note: Show CGPA 3.73/4.00 prominently. Display graduation as "Expected January 2026".
+Display note: Show CGPA 3.74/4.00 prominently. Display graduation as "Expected January 2026".
 
 ---
 
@@ -466,7 +466,7 @@ OOP, MVC, REST API design, Agile collaboration, AI-enhanced data processing (OCR
 03. ABOUT       -- Bio paragraph, 4 trait callouts, profile photo
 04. PROJECTS    -- TSync hero card (full width) + project grid below
 05. SKILLS      -- Grouped tag grid: Languages / Frontend / Backend / Databases / DevOps / Security / Other
-06. EDUCATION   -- RMSTU B.Sc. CSE, CGPA 3.73/4.00, Mar 2020 - Jan 2026
+06. EDUCATION   -- RMSTU B.Sc. CSE, CGPA 3.74/4.00, Mar 2020 - Jan 2026
 07. EXPERIENCE  -- CodeChefer internship card + UNICEF volunteer card
 08. COMPETITIONS -- Coding contest table/timeline
 09. CERTS       -- Badge grid (14 certs), each linked to verify URLs

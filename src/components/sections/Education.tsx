@@ -15,7 +15,7 @@ export function Education() {
                     </div>
                     <div className="text-left md:text-right shrink-0">
                         <div className="text-6xl md:text-8xl font-black font-serif text-primary leading-none tracking-tighter group-hover:text-accent transition-colors">
-                            3.73<span className="text-3xl md:text-4xl text-secondary">/4.00</span>
+                            3.74<span className="text-3xl md:text-4xl text-secondary">/4.00</span>
                         </div>
                     </div>
                 </div>
