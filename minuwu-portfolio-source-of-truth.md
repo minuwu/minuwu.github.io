@@ -186,7 +186,7 @@ Display guidance: Full-width hero card. Show all 3 stats as large numerics. Link
 
 ---
 
-### 6.1a Wakatta? -- 2nd Runner-up, Nagasaki-Bangladesh Hackathon
+### 6.1a Wakatta? -- 2nd Runner-up, Nagasaki-Bangladesh Hackathon 2026 (judged by Socio Future, Daishin Giken and Nagasaki Prefecture)
 | Field | Value |
 |---|---|
 | Role | Team Leader, Architecture, Sole Android Engineer (team of 5) |
@@ -456,7 +456,7 @@ OOP, MVC, REST API design, Agile collaboration, AI-enhanced data processing (OCR
 
 | Contest | Result | Date | Certificate |
 |---|---|---|---|
-| Nagasaki-Bangladesh Hackathon (team TechTsunagu, project Wakatta?) | 2nd Runner-up | Nov 2026 | https://wakatta.web.app |
+| Nagasaki-Bangladesh Hackathon 2026 (team TechTsunagu, project Wakatta?; judged by Socio Future, Daishin Giken and Nagasaki Prefecture) | 2nd Runner-up | Nov 2026 | https://wakatta.web.app |
 | PU-CSE IT FEST 2024 Programming Contest, Premier University | Participant | Jan 27, 2024 | https://drive.google.com/file/d/1GCYI5gr6RSM47x0UolcQzW5EcEjKk9OW/view?usp=drive_link |
 | 2021 ICPC Asia Dhaka Regional Contest | Rank 112 | Oct 08, 2022 | https://drive.google.com/file/d/1pqVVLXDuMIoIxVQo0U91mFSFiJbK0dc-/view?usp=drive_link |
 | 2021 ICPC Asia Dhaka Regional Online Preliminary | University Top Rank | Sep 03, 2022 | LinkedIn |

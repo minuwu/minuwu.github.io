@@ -18,7 +18,7 @@ const mainProjects = [
     },
     {
         title: "Wakatta?",
-        description: "2nd runner-up at the Nagasaki–Bangladesh Hackathon. A shop-floor messenger for Japanese factories and their foreign workers: the foreman's voice message is translated for each worker and checked with three private questions, and a machine stays locked until its worker passes. Led the team of 5 from research to product, wrote 10 of the 17 architecture decision records, and was the sole Android engineer (about 98% of the Android code).",
+        description: "2nd runner-up at the Nagasaki–Bangladesh Hackathon 2026, judged by Socio Future, Daishin Giken and Nagasaki Prefecture. A shop-floor messenger for Japanese factories and their foreign workers: the foreman's voice message is translated for each worker and checked with three private questions, and a machine stays locked until its worker passes. Led the team of 5 from research to product, wrote 10 of the 17 architecture decision records, and was the sole Android engineer (about 98% of the Android code).",
         stats: [
             { label: "Hackathon Rank", value: "3rd" },
             { label: "Android Modules", value: "27" },

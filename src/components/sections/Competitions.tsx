@@ -3,8 +3,8 @@ import { ExternalLink, Trophy } from 'lucide-react';
 
 const competitions: { contest: string; location: string; result: string; date: string; url: string; label?: string }[] = [
     {
-        contest: "Nagasaki–Bangladesh Hackathon",
-        location: "Team Leader of TechTsunagu, project Wakatta?",
+        contest: "Nagasaki–Bangladesh Hackathon 2026",
+        location: "Team Leader of TechTsunagu (Wakatta?). Judged by Socio Future, Daishin Giken and Nagasaki Prefecture",
         result: "2nd Runner-up",
         date: "Nov 2026",
         url: "https://wakatta.web.app",
