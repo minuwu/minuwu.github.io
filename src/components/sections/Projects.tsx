@@ -4,17 +4,49 @@ import { ExternalLink, Github, Play } from 'lucide-react';
 const mainProjects = [
     {
         title: "TSync - RMSTU Bus & Campus",
-        description: "Eliminated campus commute uncertainty for 500+ daily users with a real-time GPS tracking system. Built progressive architecture with a resilient gamified core loop and explicit privacy-by-design.",
+        description: "Crowdsourced campus transit app published on Google Play in March 2026. Riders share the bus location in real time, even from a background task, and others follow it on a live map. Rebuilt as a multi-tenant platform: each campus is a room with its own roles, join approval and Firebase security rules, and a credit system rewards location sharing.",
         stats: [
-            { label: "Active Buses", value: "08+" },
-            { label: "Daily Users", value: "500+" },
-            { label: "Routes Covered", value: "12" }
+            { label: "Installs", value: "139" },
+            { label: "Registered Users", value: "95" },
+            { label: "Monthly Active", value: "52" }
         ],
-        tech: ["Android", "Google Maps API", "Firebase", "Real-time GPS"],
+        tech: ["React Native", "Expo", "Firebase", "Cloud Functions", "Google Maps", "NativeWind"],
         link: "https://minuwu.is-a.dev/TSync",
         playStore: "https://play.google.com/store/apps/details?id=com.minuwu.tsync_rmstu",
         repo: null,
         isHero: true
+    },
+    {
+        title: "Wakatta?",
+        description: "2nd runner-up at the Nagasaki–Bangladesh Hackathon. A shop-floor messenger for Japanese factories and their foreign workers: the foreman's voice message is translated for each worker and checked with three private questions, and a machine stays locked until its worker passes. Led the team of 5 from research to product, wrote 10 of the 17 architecture decision records, and was the sole Android engineer (about 98% of the Android code).",
+        stats: [
+            { label: "Hackathon Rank", value: "3rd" },
+            { label: "Android Modules", value: "27" },
+            { label: "Android Tests", value: "920+" }
+        ],
+        tech: ["Kotlin", "Jetpack Compose", "Hilt", "Room", "WorkManager", "FastAPI", "Azure", "Gemini"],
+        link: "https://wakatta.web.app",
+        repo: "https://github.com/minuwu/TechTsunagu"
+    },
+    {
+        title: "ReliefOps",
+        description: "FinTech operations hub built for regional banks that process transfer-fraud (furikomi) relief cases under Japan's Act No. 133 of 2007. Covers the 6-stage case lifecycle with SLA timers, a victim self-service portal, a tamper-evident audit log, and AI reading of transfer slips that a person must approve. Led the team of 4 and built the entire frontend alone.",
+        stats: [
+            { label: "Frontend", value: "29k lines" },
+            { label: "Test Files", value: "33" },
+            { label: "Team", value: "4" }
+        ],
+        tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zustand", "Vitest", "Playwright", "FastAPI", "PostgreSQL"],
+        link: "https://reliefops.web.app",
+        repo: "https://github.com/minuwu/ReliefOps"
+    },
+    {
+        title: "Kronos",
+        description: "Immersive hourglass timer on Google Play. Flip the phone to run or reset the sand; the gyroscope drives the flow. Renders a 3D glass hourglass with a GPU particle stream, scaled to the device's power. Adds Pomodoro mode, streaks, ambient sounds, premium skins and an Android home-screen widget, and works fully offline.",
+        tech: ["React Native", "Expo", "React Three Fiber", "Three.js", "Reanimated", "RevenueCat"],
+        link: "https://kronos.turflo.online",
+        playStore: "https://play.google.com/store/apps/details?id=com.minuwu.kronos",
+        repo: null
     },
     {
         title: "DailyWizdom",
@@ -25,8 +57,8 @@ const mainProjects = [
     },
     {
         title: "EarthBNB",
-        description: "Architected a scalable MERN property listing platform featuring seamless geolocation (Mapbox), secure session auth, and instant automated cloud media pipelines.",
-        tech: ["Node.js", "Express", "MongoDB", "React", "Mapbox SDK"],
+        description: "Full-stack accommodation-listing platform with REST APIs, session authentication, Cloudinary image uploads, Mapbox locations and server-side validation.",
+        tech: ["Node.js", "Express", "MongoDB", "EJS", "Passport", "Mapbox"],
         link: "https://earthbnb-mpss.onrender.com/listings",
         repo: "https://github.com/minuwu/earthBNB"
     },
@@ -100,7 +132,7 @@ export function Projects() {
                         key={project.title}
                         className={`border border-border p-6 md:p-12 transition-all duration-300 hover:bg-neutral-100 sharp-corners group ${project.isHero ? 'bg-white' : 'bg-transparent'}`}
                     >
-                        {project.title === "TSync - RMSTU Bus & Campus" ? (
+                        {project.isHero ? (
                             <div className="w-full aspect-[21/9] md:aspect-[3/1] bg-white border-b border-border mb-10 flex items-center justify-center overflow-hidden relative group-hover:bg-neutral-100 transition-colors duration-500 sharp-corners">
                                 <img src="/gplayFeatureTSyncFormBanner.jpg" alt="TSync Feature Graphic" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" />
                             </div>

@@ -7,6 +7,6 @@ describe('App Component', () => {
         render(<App />);
 
         // Checking for the brand title
-        expect(screen.getAllByText(/Minuwu/i)[0]).toBeInTheDocument();
+        expect(screen.getAllByText(/Minhaz/i)[0]).toBeInTheDocument();
     });
 });

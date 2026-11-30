@@ -26,7 +26,7 @@ export function Hero() {
 
                 <p className="text-xl md:text-3xl text-secondary font-body leading-relaxed max-w-3xl mb-12">
                     <span className="text-7xl float-left font-serif leading-[0.8] pr-2 text-primary font-black mt-1">M</span>
-                    <strong className="text-primary font-bold">ohammad Minhazul Abedin</strong> is a Software Engineer building high-performance systems and real-time architectures currently scaling to <strong className="text-primary font-bold">500+ daily users</strong>.
+                    <strong className="text-primary font-bold">ohammad Minhazul Abedin</strong> is a Software Engineer shipping iOS and Android apps: <strong className="text-primary font-bold">two apps on Google Play</strong> and a team he led to <strong className="text-primary font-bold">2nd runner-up</strong> at a hackathon.
                 </p>
 
                 <div className="mt-12 flex flex-col sm:flex-row gap-4 items-start border-y-2 border-border py-8">

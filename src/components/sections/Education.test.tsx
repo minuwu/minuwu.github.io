@@ -1,10 +1,11 @@
+import type { ReactNode } from 'react';
 import { render, screen } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
 import { Education } from './Education';
 
 // Mock Section component as it has animations that might interfere with simple unit tests
 vi.mock('../layout/Section', () => ({
-    Section: ({ children, title }: any) => (
+    Section: ({ children, title }: { children: ReactNode; title: string }) => (
         <div>
             <h2>{title}</h2>
             {children}

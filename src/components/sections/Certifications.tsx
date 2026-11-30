@@ -3,10 +3,10 @@ import { Award, ExternalLink } from 'lucide-react';
 
 const certs = [
     {
-        title: "Fundamental IT Engineer (FE) - Level 2",
-        issuer: "BD-ITEC (BCC)",
+        title: "ITEE Fundamental IT Engineer (FE), Full Passer — 基本情報技術者試験",
+        issuer: "BD-ITEC (BCC), ITPEC · ITSS Level 2",
         date: "April 25, 2026",
-        url: "http://bditec.gov.bd/wp-content/uploads/2026/06/ITEE-Exam-Result-April-2026.pdf"
+        url: "https://drive.google.com/file/d/1F7WWlyuSyxjydw9ZzNkzO3m4i7fCgeBE/view?usp=sharing"
     },
     {
         title: "IBM Cybersecurity Analyst Professional Certificate",

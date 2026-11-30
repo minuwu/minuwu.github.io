@@ -1,11 +1,12 @@
 import { Section } from '../layout/Section';
 
 const stackCategories = [
-    { name: "Languages", items: ["JavaScript (ES6+)", "TypeScript", "Python", "C", "C++", "Java", "Prolog", "LaTeX"] },
-    { name: "Frontend", items: ["React.js", "React Native", "Next.js", "Expo", "Tailwind CSS", "Bootstrap", "Shadcn/ui", "Ant Design", "HTML5", "CSS3"] },
-    { name: "Backend", items: ["Node.js", "Express.js", "NestJS", "Passport.js", "OAuth", "Firebase"] },
-    { name: "Databases", items: ["MongoDB", "PostgreSQL", "MySQL", "Redis", "SQL Server"] },
-    { name: "DevOps & Tools", items: ["Docker", "Git/GitHub", "Postman", "Figma", "Canva", "AutoCAD", "VS Code", "Netlify", "Ubuntu/Linux", "Vite"] },
+    { name: "Languages", items: ["JavaScript (ES6+)", "TypeScript", "Swift", "Kotlin", "Python", "C", "C++", "Java", "SQL", "Prolog", "LaTeX"] },
+    { name: "Mobile", items: ["SwiftUI", "UIKit", "SwiftPM", "Combine", "Jetpack Compose", "Hilt", "Room", "WorkManager", "React Native", "Expo", "RevenueCat"] },
+    { name: "Frontend", items: ["React.js", "Next.js", "Vite", "Tailwind CSS", "Zustand", "Three.js", "Bootstrap", "Shadcn/ui", "Ant Design", "HTML5", "CSS3"] },
+    { name: "Backend", items: ["Node.js", "Express.js", "FastAPI", "NestJS", "Passport.js", "OAuth", "Firebase", "Cloud Functions"] },
+    { name: "Databases", items: ["PostgreSQL", "MongoDB", "MySQL", "Realm", "Redis", "SQL Server", "Supabase"] },
+    { name: "DevOps & Tools", items: ["Git/GitHub", "CI/CD (GitHub Actions)", "Vitest", "Playwright", "Docker", "Postman", "Figma", "Firebase Hosting", "Azure", "Ubuntu/Linux"] },
     { name: "Security", items: ["Cybersecurity Fundamentals", "Network Security and Database Vulnerabilities", "Penetration Testing and Incident Response", "Cyber Threat Intelligence", "Compliance Frameworks", "OS Security and System Administration"] },
     { name: "Other", items: ["OOP", "MVC", "REST API design", "Agile collaboration", "AI-enhanced data processing (OCR)", "SEO fundamentals"] }
 ];
@@ -23,7 +24,7 @@ export function TechStack() {
                             {category.items.map(item => (
                                 <span
                                     key={item}
-                                    className={`font-mono text-xs uppercase tracking-widest px-3 py-1 transition-colors duration-200 border sharp-corners ${(item === "JavaScript (ES6+)" || item === "TypeScript" || item === "React.js" || item === "Next.js" || item === "Node.js")
+                                    className={`font-mono text-xs uppercase tracking-widest px-3 py-1 transition-colors duration-200 border sharp-corners ${["TypeScript", "Swift", "Kotlin", "SwiftUI", "Jetpack Compose", "React Native", "React.js"].includes(item)
                                         ? "bg-primary text-bg border-primary hover:bg-bg hover:text-primary"
                                         : "bg-transparent text-primary border-border hover:border-primary"
                                         }`}

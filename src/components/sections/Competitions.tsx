@@ -1,7 +1,15 @@
 import { Section } from '../layout/Section';
 import { ExternalLink, Trophy } from 'lucide-react';
 
-const competitions = [
+const competitions: { contest: string; location: string; result: string; date: string; url: string; label?: string }[] = [
+    {
+        contest: "Nagasaki–Bangladesh Hackathon",
+        location: "Team Leader of TechTsunagu, project Wakatta?",
+        result: "2nd Runner-up",
+        date: "Nov 2026",
+        url: "https://wakatta.web.app",
+        label: "Project"
+    },
     {
         contest: "PU-CSE IT FEST 2024 Programming Contest",
         location: "Premier University",
@@ -69,7 +77,7 @@ export function Competitions() {
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-2 px-4 py-2 border border-primary text-primary font-mono text-[10px] uppercase font-bold tracking-widest hover:bg-primary hover:text-white transition-colors sharp-corners"
                             >
-                                Certificate <ExternalLink className="w-3 h-3 stroke-1" />
+                                {comp.label ?? "Certificate"} <ExternalLink className="w-3 h-3 stroke-1" />
                             </a>
                         </div>
                     </div>

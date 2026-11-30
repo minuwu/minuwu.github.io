@@ -25,10 +25,10 @@
 > "Resilient by discipline. Creative by instinct. Precise in execution. Security-conscious by design."
 
 ### Short Bio (About section)
-Mohammad Minhazul Abedin is a Software Engineer and CS graduate from Bangladesh who builds products that matter -- from a real-time Android bus-tracking system used by 500+ daily commuters, to full-stack web platforms powering real workflows. He pairs a full-stack engineering background with professional certifications in cybersecurity from Google and IBM, bringing a security-first lens to everything he ships. Whether architecting databases, crafting pixel-perfect UIs, or publishing Android apps to the Play Store, Minhaz brings attentiveness to detail, resilience under pressure, and a creative instinct that shows up in the work.
+Mohammad Minhazul Abedin is a Software Engineer and CS graduate from Bangladesh who builds products that matter -- from VMP Messenger on iOS, where monthly users grew 20x, to a crowdsourced bus-tracking app and an hourglass timer published on Google Play. He pairs a full-stack engineering background with professional certifications in cybersecurity from Google and IBM, bringing a security-first lens to everything he ships. Whether leading a team from plan to product, modularizing a native codebase, or publishing apps to the Play Store, Minhaz brings attentiveness to detail, resilience under pressure, and a creative instinct that shows up in the work.
 
 ### Personality Trait Callouts (visual cards in About section)
-- RESILIENT -- Ships despite constraints. Built TSync while a student, solving a real campus problem.
+- RESILIENT -- Ships despite constraints. Led a hackathon team to 2nd runner-up and built TSync while a student, solving a real campus problem.
 - CREATIVE -- Turns functional software into thoughtful experiences with thematic UI and strong UX instincts.
 - DETAIL-ORIENTED -- CGPA 3.74/4.00. Processed a 592k-character book into a clean dataset. Sweats the details.
 - SECURITY-AWARE -- Holds IBM Cybersecurity Analyst Professional Certificate and Google IT Support cert. Privacy-by-design in all products.
@@ -85,6 +85,24 @@ Display note: Show CGPA 3.74/4.00 prominently. Display graduation as "Expected J
 
 ## 5. WORK EXPERIENCE
 
+### Software Engineer (Android/iOS) at Avian BPO & IT
+| Field | Value |
+|---|---|
+| Company | Avian BPO & IT |
+| Role | Software Engineer (Android/iOS) |
+| Duration | July 2026 -- September 2026 |
+| Certificate | https://drive.google.com/file/d/1rrdrSTclIZuuLQfZRY8Ly3jOLZBkf238/view?usp=drivesdk |
+
+Description:
+Sole iOS engineer for VMP Messenger, a native iOS messaging and social platform. Split the Swift/SwiftUI/UIKit monolith into 27 SwiftPM modules with Realm, added 15k+ automated tests and 42 CI gates, and shipped 7 releases.
+
+Key contributions:
+- Delivered RevenueCat subscriptions, audio/video calling and live streaming; resolved App Store review blockers.
+- Monthly active users grew 20x (229 -> 4,594); D1 retention rose from 11.5% to 51.9% and D7 from 4.5% to 22.2%.
+- Wrote 98.8% of the commits through agentic coding workflows.
+
+Tech Stack: Swift, SwiftUI, UIKit, SwiftPM, Combine, Realm, RevenueCat
+
 ### Intern -- Full-Stack Developer at CodeChefer
 | Field | Value |
 |---|---|
@@ -122,7 +140,7 @@ Actively volunteering for UNICEF Bangladesh to support children's programs. Reco
 
 ## 6. PROJECTS
 
-Display order: TSync (hero card) then DailyWizdom, EarthBNB, RMSTU-edu, ViteNotice, followed by mini-projects grid.
+Display order: TSync (hero card) then Wakatta?, ReliefOps, Kronos, DailyWizdom, EarthBNB, RMSTU-edu, ViteNotice, followed by mini-projects grid.
 
 ---
 
@@ -141,10 +159,10 @@ Tagline: "Campus Transit, Solved."
 Description:
 TSync is a real-time university bus tracking system built for RMSTU students and staff. It eliminates the daily uncertainty of unpredictable bus arrivals through live GPS tracking, a community-driven crowdsourcing model, and a gamified credit economy -- making campus commutes predictable for the first time.
 
-Live Stats:
-- 08+ Active Buses
-- 500+ Daily Users
-- 12 Routes Covered
+Live Stats (Google Play, published March 2026):
+- 139 Installs
+- 95 Registered Users
+- 52 Monthly Active Users
 
 Features:
 01 -- Live Tracking: Real-time bus locations on an interactive map. Know exactly when your bus arrives.
@@ -162,9 +180,54 @@ Privacy and Security Architecture:
 - Privacy policy: https://minuwu.is-a.dev/TSync (Privacy section)
 - Terms: https://minuwu.is-a.dev/TSync (Terms section)
 
-Inferred Tech Stack: Android (Java/Kotlin), Google Maps API, Google Sign-In, Google Cloud, Firebase, Real-time GPS
+Tech Stack: React Native, Expo, Firebase (Auth, Firestore, Realtime DB, Cloud Functions), Google Maps, Google Sign-In, NativeWind. Rebuilt as a multi-tenant platform: each campus is a room with its own roles, join approval and Firebase security rules.
 
 Display guidance: Full-width hero card. Show all 3 stats as large numerics. Link to Play Store and website. Show TSync logo.
+
+---
+
+### 6.1a Wakatta? -- 2nd Runner-up, Nagasaki-Bangladesh Hackathon
+| Field | Value |
+|---|---|
+| Role | Team Leader, Architecture, Sole Android Engineer (team of 5) |
+| Date | November 2026 |
+| Website | https://wakatta.web.app |
+| Repository | https://github.com/minuwu/TechTsunagu |
+
+Description:
+Shop-floor messenger for Japanese factories and their foreign workers. The foreman's voice message is translated for each worker and checked with three private questions; a machine stays locked until its worker passes. Led the team from research to product, wrote 10 of the 17 architecture decision records and the Android architecture plan, and built about 98% of the 119k-line Android app: 27 modules, offline outbox, App Links, push, QR scanning, voice input, 920+ tests, CI, releases up to v1.0.4.
+
+Tech Stack: Kotlin, Jetpack Compose, Navigation 3, Hilt, Room, WorkManager, Retrofit, CameraX, Tink. Team stack: React 19, FastAPI, PostgreSQL, Azure, Gemini.
+
+---
+
+### 6.1b ReliefOps -- FinTech
+| Field | Value |
+|---|---|
+| Role | Team Leader, Architecture, Sole Frontend Engineer (team of 4) |
+| Date | November 2026 |
+| Website | https://reliefops.web.app |
+| Repository | https://github.com/minuwu/ReliefOps |
+
+Description:
+Operations hub built for regional banks that process transfer-fraud (furikomi) relief cases under Japan's Act No. 133 of 2007: the 6-stage case lifecycle with SLA timers, a victim self-service portal, a tamper-evident audit log, and AI reading of transfer slips that a person must approve. Built the entire frontend alone (about 29k lines, 33 test files). Key decisions: contract-first API, a person approves every AI result, each bank sees only its own cases (PostgreSQL row-level security).
+
+Tech Stack: React 18, TypeScript, Vite, Tailwind CSS, Zustand, Vitest, Playwright, Firebase Hosting. Team backend: FastAPI, PostgreSQL, Gemini.
+
+---
+
+### 6.1c Kronos -- Hourglass Timer
+| Field | Value |
+|---|---|
+| Role | Solo Developer |
+| Duration | April 2026 -- June 2026 |
+| Play Store | https://play.google.com/store/apps/details?id=com.minuwu.kronos |
+| Website | https://kronos.turflo.online |
+
+Description:
+Immersive hourglass timer. Flip the phone to run or reset the sand; the gyroscope drives the flow. Renders a 3D glass hourglass with a GPU particle stream, scaled to the device's power. Adds Pomodoro mode, streaks, ambient sounds, premium skins, an Android home-screen widget, and works fully offline.
+
+Tech Stack: React Native, Expo, React Three Fiber, Three.js, expo-gl, Reanimated, expo-sensors, Zustand, RevenueCat
 
 ---
 
@@ -290,19 +353,22 @@ Description: Spotify-inspired frontend with sidebar navigation, scrollable playl
 ## 7. SKILLS AND TECHNOLOGIES
 
 ### Languages
-JavaScript (ES6+) [Primary], TypeScript [Primary], Python, C, C++, Java, Prolog, LaTeX
+JavaScript (ES6+), TypeScript [Primary], Swift [Primary], Kotlin [Primary], Python, C, C++, Java, SQL, Prolog, LaTeX
+
+### Mobile
+SwiftUI, UIKit, SwiftPM, Combine, Jetpack Compose, Hilt, Room, WorkManager, React Native, Expo, RevenueCat
 
 ### Frontend
-React.js, React Native, Next.js, Expo, Tailwind CSS, Bootstrap, Shadcn/ui, Ant Design, HTML5, CSS3
+React.js, Next.js, Vite, Tailwind CSS, Zustand, Three.js, Bootstrap, Shadcn/ui, Ant Design, HTML5, CSS3
 
 ### Backend
-Node.js, Express.js, NestJS, Passport.js, OAuth, Firebase
+Node.js, Express.js, FastAPI, NestJS, Passport.js, OAuth, Firebase, Cloud Functions
 
 ### Databases
-MongoDB, PostgreSQL, MySQL, Redis, SQL Server
+PostgreSQL, MongoDB, MySQL, Realm, Redis, SQL Server, Supabase
 
 ### DevOps and Tools
-Docker, Git/GitHub, Postman, Figma, Canva, AutoCAD, VS Code, Netlify, Ubuntu/Linux, Vite
+Git/GitHub, CI/CD (GitHub Actions), Vitest, Playwright, Docker, Postman, Figma, Firebase Hosting, Azure, Ubuntu/Linux
 
 ### Security
 Cybersecurity Fundamentals, Network Security and Database Vulnerabilities, Penetration Testing and Incident Response, Cyber Threat Intelligence, Compliance Frameworks, OS Security and System Administration
@@ -313,6 +379,11 @@ OOP, MVC, REST API design, Agile collaboration, AI-enhanced data processing (OCR
 ---
 
 ## 8. CERTIFICATIONS
+
+### 8.0 ITEE Fundamental IT Engineer (FE), Full Passer -- 基本情報技術者試験
+- Issuer: BD-ITEC (BCC), ITPEC -- ITSS Level 2
+- Date: April 25, 2026
+- Certificate: https://drive.google.com/file/d/1F7WWlyuSyxjydw9ZzNkzO3m4i7fCgeBE/view?usp=sharing
 
 ### 8.1 IBM Cybersecurity Analyst Professional Certificate
 - Issuer: IBM / Coursera
@@ -385,6 +456,7 @@ OOP, MVC, REST API design, Agile collaboration, AI-enhanced data processing (OCR
 
 | Contest | Result | Date | Certificate |
 |---|---|---|---|
+| Nagasaki-Bangladesh Hackathon (team TechTsunagu, project Wakatta?) | 2nd Runner-up | Nov 2026 | https://wakatta.web.app |
 | PU-CSE IT FEST 2024 Programming Contest, Premier University | Participant | Jan 27, 2024 | https://drive.google.com/file/d/1GCYI5gr6RSM47x0UolcQzW5EcEjKk9OW/view?usp=drive_link |
 | 2021 ICPC Asia Dhaka Regional Contest | Rank 112 | Oct 08, 2022 | https://drive.google.com/file/d/1pqVVLXDuMIoIxVQo0U91mFSFiJbK0dc-/view?usp=drive_link |
 | 2021 ICPC Asia Dhaka Regional Online Preliminary | University Top Rank | Sep 03, 2022 | LinkedIn |
@@ -480,7 +552,7 @@ OOP, MVC, REST API design, Agile collaboration, AI-enhanced data processing (OCR
 
 ```html
 <title>Mohammad Minhazul Abedin -- Software Engineer</title>
-<meta name="description" content="Portfolio of Mohammad Minhazul Abedin (minuwu) -- Software Engineer from Bangladesh. Builder of TSync (500+ daily users), full-stack developer, cybersecurity-certified." />
+<meta name="description" content="Portfolio of Mohammad Minhazul Abedin (minuwu) -- Software Engineer from Bangladesh. Ships iOS and Android apps; two apps on Google Play; hackathon 2nd runner-up as team leader." />
 <meta name="author" content="Mohammad Minhazul Abedin" />
 <meta name="keywords" content="minuwu, Mohammad Minhazul Abedin, Software Engineer, Bangladesh, TSync, Full-Stack, Cybersecurity, Android, React, Node.js" />
 <meta property="og:title" content="Mohammad Minhazul Abedin -- minuwu" />
@@ -500,7 +572,7 @@ OOP, MVC, REST API design, Agile collaboration, AI-enhanced data processing (OCR
 ## 13. RESUME DOWNLOAD
 
 - Button label: "Download CV"
-- Link: https://www.overleaf.com/read/fyrsgkcsxtjp#0bc1a5
+- Link: /cv_Mohammad_Minhazul_Abedin.pdf (built from main.tex in the cv repo)
 - Placement: Navbar (persistent), Hero section, Contact section
 - Behavior: Opens in new tab
 
@@ -527,5 +599,5 @@ OOP, MVC, REST API design, Agile collaboration, AI-enhanced data processing (OCR
 
 ---
 
-Document version 2.0 -- Complete. Generated March 2026.
+Document version 2.1 -- Updated November 2026 (Avian, Wakatta?, ReliefOps, Kronos, real TSync stats, FE certificate).
 Sources: GitHub (github.com/minuwu) | Overleaf CV (overleaf.com/read/fyrsgkcsxtjp) | TSync (minuwu.is-a.dev/TSync)

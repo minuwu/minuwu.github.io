@@ -2,6 +2,19 @@ import { Section } from '../layout/Section';
 
 const experiences = [
     {
+        role: "Software Engineer (Android/iOS)",
+        company: "Avian BPO & IT",
+        date: "July 2026 – September 2026",
+        description: "Sole iOS engineer for VMP Messenger, a native iOS messaging and social platform. Split the Swift/SwiftUI/UIKit monolith into 27 SwiftPM modules with Realm, added 15k+ automated tests and 42 CI gates, and shipped 7 releases.",
+        details: [
+            "Delivered RevenueCat subscriptions, audio/video calling and live streaming; resolved App Store review blockers.",
+            "Monthly active users grew 20× (229 → 4,594); D1 retention rose from 11.5% to 51.9% and D7 from 4.5% to 22.2%.",
+            "Wrote 98.8% of the commits through agentic coding workflows."
+        ],
+        tech: ["Swift", "SwiftUI", "UIKit", "SwiftPM", "Combine", "Realm", "RevenueCat"],
+        cert: "https://drive.google.com/file/d/1rrdrSTclIZuuLQfZRY8Ly3jOLZBkf238/view?usp=drivesdk"
+    },
+    {
         role: "Intern (Full-Stack Developer)",
         company: "CodeChefer",
         date: "May 2025 – August 2025",

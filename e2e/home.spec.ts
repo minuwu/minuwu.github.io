@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test('home page loads and displays brand', async ({ page }) => {
     await page.goto('/');
-    const brandNav = page.locator('nav').getByText('Minuwu').first();
+    const brandNav = page.locator('nav').getByText('Minhaz').first();
     await expect(brandNav).toBeVisible();
 });
 
